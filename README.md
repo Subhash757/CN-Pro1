@@ -210,5 +210,3 @@ Modern mobile browsers enforce a **Secure Context (HTTPS)** for `navigator.media
 - **Strict Symmetric NATs:** Direct P2P fails behind symmetric NATs without an external TURN server (`coturn` recommended for internet deployments).
 - **Browser File Handle Persistence:** Browsers revoke `File` object handles upon tab reload for security; resuming after a full sender reload requires reselecting the original file for SHA-256 verification.
 - **Future Enhancements:** File System Access API (`showSaveFilePicker`) streaming directly to disk for multi-GB files, end-to-end room key verification SAS fingerprints, and automated `coturn` ephemeral credential generation.
-#   C N - P r o  
- 
